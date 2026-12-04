@@ -1,0 +1,26 @@
+# Tom Wang (王富永)
+
+> Personal site of Tom Wang. He has built products, worked in early-stage venture, and now leads New York growth for Karpo and runs CEC, a founder community of 2,000+ in New York.
+
+The site is a single page at https://tomwang.me/. Its content is bilingual (Chinese and English) and lives in one file in the source repository: https://github.com/Savagettom/tom-personal-site/blob/main/src/content.js
+
+## Now
+
+- Founding Growth Lead, New York, at MachinePulse (the company behind Karpo, a Personal AI product). Since September 2026.
+- President of CEC (Chinese Entrepreneurs Community), a New York founder community. Since June 2026. https://cec.ventures
+- BA Economics at New York University, 2024-2027.
+
+## Before
+
+- Investor, Fosun RZ Capital, May-August 2026.
+- Researcher, Etna Labs, March-May 2026.
+- Investor, HouXue Capital (Shanghai), September 2025-January 2026.
+- Cofounder and CEO, TMT Bot, August 2025-January 2026. Exited.
+- Founder, Utopia Network, 2025. Exited.
+- High school: started Instant Bite, selling lunch boxes at school. Middle school: resold sneakers.
+
+## Contact
+
+- Email: fw2433@nyu.edu
+- LinkedIn: https://www.linkedin.com/in/tomwang111
+- Xiaohongshu: @野蛮人Tom
